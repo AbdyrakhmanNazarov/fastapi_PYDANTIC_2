@@ -1,0 +1,42 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===== Virtual Environment =====
+venv/
+.env/
+.venv/
+
+# ===== FastAPI / Uvicorn =====
+*.log
+
+# ===== IDE / Editors =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Pytest =====
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== Migrations (если НЕ хочешь хранить) =====
+# alembic/versions/
+
+# ===== Environment files =====
+.env
+.env.*
+
+# ===== Build / Distribution =====
+build/
+dist/
+*.egg-info/
+
+# ===== SQLite (если используешь) =====
+*.sqlite3
